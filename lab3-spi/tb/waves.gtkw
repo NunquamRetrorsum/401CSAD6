@@ -1,0 +1,28 @@
+[dumpfile] "build/spi_master.vcd"
+[timestart] 0
+[size] 1500 620
+[pos] 40 60
+*-21.500000 0
+[sst_width] 160
+[signals_width] 190
+[sst_expanded] 0
+@28
+spi_master_tb.clk
+spi_master_tb.rst
+spi_master_tb.start
+@22
+spi_master_tb.tx_data[7:0]
+@28
+spi_master_tb.ss_n
+spi_master_tb.sck
+spi_master_tb.mosi
+spi_master_tb.miso
+@22
+spi_master_tb.slave_tx[7:0]
+spi_master_tb.slave_rx[7:0]
+spi_master_tb.rx_data[7:0]
+@28
+spi_master_tb.rx_valid
+spi_master_tb.busy
+spi_master_tb.done
+spi_master_tb.dut.u_tx.state[1:0]
