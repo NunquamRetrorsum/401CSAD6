@@ -36,6 +36,7 @@ gtkwave build/spi_master.vcd tb/waves.gtkw    # перегляд у GTKWave
 
 ## Осцилограми
 
+![GTKWave](docs/wave-gtkwave.png)
 ![Один кадр](docs/wave-frame.png)
 ![Чотири обміни](docs/wave-overview.png)
 ![Початок кадру](docs/wave-start.png)
